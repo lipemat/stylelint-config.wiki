@@ -1,1 +1,1 @@
-- [Version 2 migration]
+- [Version 2 migration](https://github.com/lipemat/stylelint-config/wiki/Version-2-Migration)
